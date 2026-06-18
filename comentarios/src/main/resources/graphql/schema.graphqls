@@ -1,0 +1,69 @@
+type Comentario {
+    id: ID
+    usuarioId: Int
+    hotelId: Int
+    reservaId: Int
+    puntuacion: Float
+    comentario: String
+    fechaCreacion: String
+    nombreHotel: String
+}
+
+type Query {
+
+    listarComentariosHotel(
+        nombreUsuario: String!,
+        contrasena: String!,
+        nombreHotel: String!
+    ): [Comentario]
+
+    listarComentariosUsuario(
+        nombreUsuario: String!,
+        contrasena: String!
+    ): [Comentario]
+
+
+    mostrarComentarioUsuarioReserva(
+        nombreUsuario: String!,
+        contrasena: String!,
+        reservaId: Int!
+    ): Comentario
+
+
+    puntuacionMediaHotel(
+        nombreHotel: String!,
+        nombreUsuario: String!,
+        contrasena: String!
+    ): Float
+
+
+    puntuacionesMediasUsuario(
+        nombreUsuario: String!,
+        contrasena: String!
+    ): Float
+}
+
+type Mutation {
+
+    crearComentario(
+        nombreUsuario: String!,
+        contrasena: String!,
+        nombreHotel: String!,
+        reservaId: Int!,
+        puntuacion: Float!,
+        comentario: String!
+    ): Comentario
+
+
+    eliminarComentarioDeUsuario(
+        nombreUsuario: String!,
+        contrasena: String!,
+        comentarioId: String!
+    ): String
+
+    eliminarComentarios: String
+}
+
+
+
+
