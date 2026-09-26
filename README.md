@@ -2,6 +2,7 @@
 
 Sistema de microservicios para la gestión de reservas y comentarios de hoteles. Permite registrar usuarios, administrar hoteles y habitaciones, realizar reservas y dejar comentarios con puntuaciones, todo ello a través de una API Gateway que centraliza las peticiones. Los servicios se descubren mediante un servidor Eureka.
 Proyecto realizado para el modulo de Acceso a datos mientras cursaba el ciclo superior de Desarrollo de aplicaciones multiplataforma (DAM).
+Para este proyecto no hemos usado control de versiones por temas practicos, rectificaciones constantes y acelerar el aprendizaje.
 
 ---
 
